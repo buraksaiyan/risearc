@@ -1,0 +1,60 @@
+/* RiseArc 2027: shared design tokens, warm leading edge, no decorative animation. */
+:root{--bg:#0d0514;--surface:#16101d;--raised:#211a2a;--pressed:#2c2437;--line:#332b3d;--text:#f4f0f7;--muted:#b4abbe;--purple:#f4f0f7;--cyan:#ffa500;--green:#39d353;--ember:#ffa500;color-scheme:dark}
+body{font-family:Satoshi,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-weight:500;letter-spacing:0}
+.site-nav,main,footer{width:min(1160px,calc(100% - 64px))}
+.topbar{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}
+.site-nav{height:80px}
+.brand{font-weight:700;font-size:22px}.brand img{width:36px;height:36px}
+.nav-links{gap:24px}.nav-links a{font-size:14px}
+.nav-download{background:var(--ember);border:1px solid var(--ember);color:var(--bg);border-radius:12px;padding:12px 20px;font-size:14px}
+.nav-download:hover{background:#ffc15a;color:var(--bg)}
+.eyebrow{color:var(--ember);text-transform:none;font:700 13px/1.4 Satoshi,sans-serif;letter-spacing:.035em}
+.product-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;text-align:left;gap:clamp(32px,7vw,100px);padding:64px 0 68px}
+.hero-content{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.hero-content .app-icon{width:64px;height:64px;border-radius:16px;box-shadow:none}
+.hero-content .eyebrow{margin:24px 0 18px}
+.hero-content h1{font-size:clamp(58px,7vw,98px);font-weight:500;letter-spacing:-.065em;line-height:.99;max-width:700px}
+.hero-content h1 span{color:var(--ember);letter-spacing:inherit}
+.hero-line{font-size:22px;margin-top:24px;font-weight:500;color:var(--text)}
+.hero-copy{font-size:18px;max-width:470px;line-height:1.6;margin:10px 0 24px}
+.store-links{justify-content:flex-start}.store-link{transition:opacity .14s ease}.store-link:hover{opacity:.8;transform:none}
+.availability{margin-top:18px;font-size:13px}
+.hero-product{margin:0;display:grid;justify-items:center;gap:14px;min-width:0}
+.hero-frame{background:var(--surface);border:1px solid var(--line);border-radius:36px;padding:20px;width:min(100%,382px);display:grid;place-items:center}
+.hero-frame img{width:100%;max-width:290px;height:auto;max-height:630px;object-fit:contain;border-radius:26px;border:1px solid var(--line)}
+.hero-product figcaption{font-size:12px;color:var(--muted);text-align:center}
+.section-heading h2,.snapshot-heading h2{font-weight:500;letter-spacing:-.025em;font-size:clamp(32px,4vw,48px);line-height:1.12}
+.preview-heading h2{font-size:27px;font-weight:500;letter-spacing:-.02em}
+.preview-heading{align-items:baseline;margin-bottom:24px}
+.screen-rail{gap:22px}.screen-rail figure{background:var(--surface);padding:14px;border-radius:20px;border:1px solid var(--line)}
+.screen-rail img{aspect-ratio:auto;object-fit:contain;background:var(--bg);border-radius:14px;border-color:var(--line)}
+.screen-rail figcaption{margin:12px 2px 2px;color:var(--text)}
+.screen-rail figcaption span{color:var(--ember)}
+.trust-strip{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.trust-strip span:nth-child(n) b{color:var(--text);font-size:15px}.trust-strip small{font-size:12px}
+section{padding:88px 0}.app-preview{padding:24px 0 56px}
+.mode-list article{padding:28px 0}.mode-list h3{font-weight:500;font-size:25px}.mode-list strong{color:var(--muted);font-weight:700;text-transform:none;letter-spacing:0}
+.feature-grid{gap:12px}.feature-grid article{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:none;padding:28px}.feature-grid h3{font-weight:500;font-size:23px;margin:16px 0 8px}
+.feature-grid article:nth-child(n) .number{color:var(--muted)}
+.stats-demo-shell,.plan-grid article,.stats-info-panel{background:var(--surface);border-color:var(--line);border-radius:20px;box-shadow:none}
+.stats-info-panel{background:var(--raised)}
+.radar svg{filter:none}.radar.overall-mode .radar-fill{fill:#f4f0f7;fill-opacity:.13;stroke:var(--text)}
+.chart-label{background:var(--raised);border-radius:10px}
+.chart-label.active,.stat-box.selected{box-shadow:none}
+.stat-box{border-radius:12px;background:var(--raised)}.stat-box-top b{text-transform:none;font-size:12px}
+.premium-plan{border-color:var(--line)!important}.premium-plan>div p{color:var(--ember)!important}
+.plan-grid article>div p{font-size:14px}
+.faq-list summary{font-weight:500;font-size:20px}
+.download{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface);border-radius:20px;padding:40px;margin:40px 0;gap:24px}
+.download h2{font-weight:500;letter-spacing:-.02em}.download .store-links{justify-content:center}
+.legal .legal-links a{padding:24px 0}.legal-links span{font-weight:500}
+footer{font-size:14px}.footer-brand{font-weight:500}.footer-column strong{color:var(--text)}
+.document{max-width:800px;font-size:17px;line-height:1.75}
+.document h1{font-weight:500;font-size:clamp(36px,5vw,54px);letter-spacing:-.035em;line-height:1.12}
+.document h2{font-weight:500;font-size:25px;letter-spacing:-.01em}
+.document p,.document li{color:var(--muted)}.document a{color:var(--ember)}
+.document-nav .document-back{color:var(--muted)}.document-nav a{font-weight:500}
+:focus-visible{outline-color:var(--ember)}
+@media(max-width:960px){.site-nav,main,footer{width:calc(100% - 48px)}.nav-links{gap:16px}.nav-links a{font-size:13px}.product-intro{gap:32px;padding-block:48px}.hero-content h1{font-size:clamp(52px,8vw,72px)}.screen-rail{gap:12px}.screen-rail figure{padding:10px}}
+@media(max-width:760px){.site-nav,main,footer{width:calc(100% - 36px)}.site-nav{height:68px}.product-intro{grid-template-columns:1fr;padding:36px 0 48px;gap:32px}.hero-content h1{font-size:clamp(56px,11vw,80px)}.hero-copy{font-size:17px}.hero-frame{max-width:315px;padding:12px}.hero-frame img{max-width:245px}.hero-product figcaption{font-size:11px}.app-preview{padding-bottom:32px}.preview-heading h2{font-size:24px}.screen-rail figure{flex-basis:210px}.screen-rail{padding-bottom:12px}.trust-strip span{padding:18px 10px}.trust-strip small{font-size:11px}.trust-strip span:nth-child(n) b{font-size:13px}section{padding:56px 0}.download{padding:28px 20px;margin:24px 0}.document{width:min(800px,calc(100% - 36px));font-size:16px}.document h2{font-size:23px}.document-footer{width:calc(100% - 36px)}}
+@media(max-width:360px){.hero-content h1{font-size:48px}.store-links{gap:4px}.store-link.apple img{width:120px}.store-link.google img{width:132px}.hero-line{font-size:20px}.stat-box-top b{font-size:10px}}
