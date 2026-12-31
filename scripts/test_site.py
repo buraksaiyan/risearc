@@ -64,7 +64,7 @@ class SiteTests(unittest.TestCase):
             with self.subTest(page=filename):
                 page = Page((ROOT / filename).read_text())
                 text = " ".join(page.text)
-                text = text.replace("feedback@1inzone.app", "").replace("com.inzoneapp.inzone", "")
+                text = text.replace("1inzoneapp@gmail.com", "").replace("com.inzoneapp.inzone", "")
                 self.assertIn("RiseArc", text)
                 self.assertNotRegex(text, r"(?i)\binzone\b")
                 self.assertNotIn("pending review", text)
@@ -99,7 +99,7 @@ class SiteTests(unittest.TestCase):
 
     def test_store_and_support_identities(self):
         home = (ROOT / "index.html").read_text()
-        for value in (BASE, "feedback@1inzone.app",
+        for value in (BASE, "1inzoneapp@gmail.com",
                       "https://apps.apple.com/app/id6789995346",
                       "https://play.google.com/store/apps/details?id=com.inzoneapp.inzone"):
             self.assertIn(value, home)
@@ -122,7 +122,7 @@ class SiteTests(unittest.TestCase):
         for url in sitemap.getroot():
             loc = url.find("{*}loc").text
             self.assertTrue(loc.startswith(BASE))
-            expected = "2026-11-29" if loc.endswith("/PRIVACY_POLICY.html") else "2027-01-01" if loc == BASE else "2026-10-07"
+            expected = "2027-01-01"
             self.assertEqual(url.find("{*}lastmod").text, expected)
 
 

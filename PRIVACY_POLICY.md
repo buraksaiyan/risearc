@@ -154,7 +154,7 @@ You can:
 - Delete individual content in the App
 - Reset progress from Settings
 - Permanently delete your account and synchronized data from **Settings > Delete Account**
-- Request deletion at [feedback@1inzone.app](mailto:feedback@1inzone.app) if you cannot access the App
+- Request deletion at [1inzoneapp@gmail.com](mailto:1inzoneapp@gmail.com) if you cannot access the App
 
 See the dedicated [Account and Data Deletion page](/account-deletion.html) for details.
 
@@ -168,7 +168,7 @@ Protected backups may retain deleted data for a limited period before routine ex
 
 Depending on where you live, you may have rights to access, correct, export, restrict, object to, or delete personal data. You can disconnect third-party identities through the relevant provider and manage store subscriptions through Apple App Store or Google Play.
 
-To submit a privacy request, contact [feedback@1inzone.app](mailto:feedback@1inzone.app). We may need the account username, connected email, or other limited information to verify that the request relates to your account. Guest users can delete their account directly in the App.
+To submit a privacy request, contact [1inzoneapp@gmail.com](mailto:1inzoneapp@gmail.com). We may need the account username, connected email, or other limited information to verify that the request relates to your account. Guest users can delete their account directly in the App.
 
 ---
 
@@ -194,6 +194,8 @@ We may update this policy as RiseArc changes. Material updates will be presented
 
 For privacy questions or requests:
 
-**Email:** [feedback@1inzone.app](mailto:feedback@1inzone.app)
+**Email:** [1inzoneapp@gmail.com](mailto:1inzoneapp@gmail.com)
 
 **Developer:** Burak Furkan Koken, individual developer
+
+Support contact updated January 1, 2027.

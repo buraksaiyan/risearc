@@ -165,6 +165,8 @@ These Terms and the Privacy Policy form the agreement between you and RiseArc re
 
 For questions about these Terms:
 
-**Email:** [feedback@1inzone.app](mailto:feedback@1inzone.app)
+**Email:** [1inzoneapp@gmail.com](mailto:1inzoneapp@gmail.com)
 
 **Developer:** Burak Furkan Koken, individual developer
+
+Support contact updated January 1, 2027.
